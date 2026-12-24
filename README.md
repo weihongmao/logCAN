@@ -37,6 +37,11 @@
 14. [Keyboard Shortcuts](#14-keyboard-shortcuts)
 15. [FAQ](#15-faq)
 
+
+## Contact
+- Email: weihm1980@126.com
+- QQ: 2960851886
+
 ---
 
 ## 1. Tool Overview
